@@ -1,0 +1,25 @@
+The dataset was obtained from the given online interactive graph. The data points were represented by blue dots, and the exact coordinates of each point were recorded by hovering the mouse cursor over the dots.
+
+x = [-8.80, -6.30, -3.60, -1.10, 1.30, 3.70, 6.30, 8.70, 9.90]
+y = [-6.70, -4.40, -2.00, 0.40, 2.10, 4.30, 6.40, 8.10, 9.10]
+
+Each pair represents one observation from the graph.
+
+
+Methodology
+
+To quantify the linear relationship between the variables x and y, Pearson’s correlation coefficient was calculated. Pearson’s correlation measures both the strength and direction of a linear relationship between two numerical variables.
+
+
+
+The calculation was implemented in Python using NumPy, which applies the standard Pearson correlation formula internally.
+
+The computed Pearson correlation coefficient is:
+
+𝑟 ≈ 0.998
+
+
+The obtained value of r ≈ 0.998 indicates a very strong positive linear correlation between the variables. This means that as the value of 𝑥
+increases, the value of 𝑦 also increases in an almost perfectly linear manner.
+
+This result is consistent with the visual appearance of the scatter plot, where the data points closely follow an increasing straight-line pattern.

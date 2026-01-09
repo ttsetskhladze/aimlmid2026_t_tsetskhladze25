@@ -1,0 +1,26 @@
+C:\Users\ttset\PycharmProjects\PythonProject\.venv\Scripts\python.exe C:\Users\ttset\PycharmProjects\PythonProject\regression.py 
+
+Model Coefficients:
+Intercept: -9.046563559536843
+words: 0.0069
+links: 0.8932
+capital_words: 0.4341
+spam_word_count: 0.7225
+
+Confusion Matrix:
+[[352  13]
+ [ 21 364]]
+
+Accuracy: 95.47%
+
+Email classification: Spam
+Extracted features:
+ words  links  capital_words  spam_word_count
+    18      1              6                8
+
+Email classification: Legitimate
+Extracted features:
+ words  links  capital_words  spam_word_count
+    18      0              0                0
+
+Process finished with exit code 0
